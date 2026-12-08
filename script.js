@@ -91,6 +91,6 @@ submitBtn.addEventListener("click", () => {
     // Display Score
     scoreDisplay.textContent = `Your Score: ${score}/${questions.length}`;
     
-    // Save Final Score to Local Storage (As requested by test case)
-    localStorage.setItem("quizScore", score);
+    // Save Final Score to Local Storage (Key changed to 'score')
+    localStorage.setItem("score", score); 
 });
