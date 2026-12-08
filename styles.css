@@ -1,1 +1,30 @@
-/*  your css code here. If applicable */
+/* your css code here. If applicable. */
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+.question-block {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.question-text {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.options-container label {
+    display: block;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+#score-display {
+    margin-top: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: green;
+}
